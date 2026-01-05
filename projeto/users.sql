@@ -1,0 +1,12 @@
+create user 'fernando@localhost' identified by 'fern4nd0';
+ create user 'diego@localhost' identified by 'd1eg0';
+ create user 'jonathan@localhost' identified by 'j0n4th4n';
+ create user 'ricardo@localhost' identified by 'r1c4rd0';
+ create user 'leonardo@localhost' identified by 'le0n4rd0';
+ create role if not exists 'administrador', 'funcionario', 'cliente';
+ grant all on *.* to 'administrador' with grant option;
+ grant all on escola_idiomas.* to 'funcionario' with grant option;
+ grant select on escola_idiomas.contrato to 'cliente' with grant option;
+ grant 'administrador' to 'diego@localhost';
+ grant 'funcionario' to 'fernando@localhost', 'jonathan@localhost';
+ grant 'cliente' to 'ricardo@localhost', 'leonardo@localhost';
