@@ -39,6 +39,8 @@ MySQL / MariaDB: Motor de base de dados.
 SQL Power Architect / MySQL Workbench: Ferramentas de modelagem.
 
 📁 Estrutura do Repositório
+
 /modelagens: Contém os diagramas (Conceitual e Lógico) e a documentação de alterações de requisitos.
+
 
 /projeto: Scripts de criação (database-1.sql), consultas (queries-1.sql), gestão de utilizadores (users.sql) e transações (transactions.sql).
